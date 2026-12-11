@@ -7,11 +7,11 @@
 
 #datatype
 
-text = "Hello, World!"
+__text__ = "Hello, World!"
 
 print(type("Hello, World!"))
 
-print(text[-1])
+print(__text__[-1])
 
 number = 123_4556_44555
 print(number)
